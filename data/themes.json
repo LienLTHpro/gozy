@@ -1,0 +1,613 @@
+[
+ {
+  "id": "chua-huong",
+  "group": "dau-nam",
+  "name": "Chùa Hương, đò suối Yến",
+  "dest": "Hà Nội",
+  "slug": "ha-noi",
+  "when": "Khai hội mùng 6 tháng Giêng (11/2/2027), hội kéo dài đến hết tháng Ba âm (khoảng 5/5/2027). Lịch chính thức 2027 nên xem lại sát ngày.",
+  "nights": 0,
+  "why": "Ngồi đò giữa hai bên núi rồi leo lên động, đi gọn trong một ngày từ Hà Nội.",
+  "stops": [
+   "Bến Đục",
+   "Đền Trình",
+   "Suối Yến",
+   "Chùa Thiên Trù",
+   "Động Hương Tích"
+  ],
+  "tip": "Từ 1/1/2027, cáp treo khứ hồi người lớn 300.000đ, đi từ 15h còn 260.000đ nếu mua tại quầy. Mang giày đế bám và ít tiền mặt.",
+  "caution": "Mùa hội rất đông, bậc đá dốc. Lên đò nhớ mặc áo phao, chỉ trả đúng giá niêm yết và mua vé ở quầy.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch chùa Hương (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-chua-huong-5039763.html"
+   },
+   {
+    "title": "Giá vé cáp treo chùa Hương theo khung giờ (Tiền Phong)",
+    "url": "https://tienphong.vn/chua-huong-dieu-chinh-gia-ve-cap-treo-theo-khung-gio-thao-do-151-hang-quan-vi-pham-truoc-mua-le-hoi-post1905180.tpo"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "yen-tu",
+  "group": "dau-nam",
+  "name": "Yên Tử lên chùa Đồng",
+  "dest": "Quảng Ninh",
+  "slug": "ha-long",
+  "when": "Khai hội mùng 10 tháng Giêng (15/2/2027), kéo dài đến hết tháng Ba âm (khoảng 5/5/2027).",
+  "nights": 1,
+  "why": "Đường núi qua rừng tùng cổ, vừa đi lễ vừa leo núi, lại dễ ghép thêm Hạ Long.",
+  "stops": [
+   "Chùa Trình",
+   "Suối Giải Oan",
+   "Đường tùng cổ",
+   "Chùa Hoa Yên",
+   "Chùa Đồng"
+  ],
+  "tip": "Nên rời Hà Nội trước 7h. Vé cáp treo khứ hồi tham khảo khoảng 360.000đ đến 430.000đ, nên mua trước trên mạng. Mặc kín đáo, đi giày leo núi.",
+  "caution": "Cuối tuần và ngày rằm rất đông. Đoạn từ Hoa Yên lên chùa Đồng dốc, người lớn tuổi nên cân nhắc.",
+  "links": [
+   {
+    "title": "Hành hương Yên Tử đầu năm (Sun Paradise Land)",
+    "url": "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/hanh-huong-yen-tu-dau-nam-lich-trinh-kinh-nghiem-chi-tiet-16193"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "bai-dinh-tam-chuc",
+  "group": "dau-nam",
+  "name": "Bái Đính, Tràng An, Tam Chúc",
+  "dest": "Ninh Bình",
+  "slug": "ninh-binh",
+  "when": "Bái Đính khai hội mùng 6 tháng Giêng (11/2/2027). Hội Tam Chúc năm 2026 từ mùng 10 đến rằm, nếu giữ lệ thì năm 2027 là 15/2/2027 đến 20/2/2027.",
+  "nights": 1,
+  "why": "Hai quần thể chùa lớn cùng một chiều đường, chen giữa là buổi ngồi thuyền Tràng An cho đỡ mỏi chân.",
+  "stops": [
+   "Chùa Bái Đính",
+   "Tràng An",
+   "Cố đô Hoa Lư",
+   "Chùa Tam Chúc"
+  ],
+  "tip": "Khuôn viên hai chùa đều rộng, nên tính cả tiền xe điện và đi giày êm. Ngủ lại Ninh Bình để không phải dồn hai chùa vào một ngày.",
+  "caution": "Ngày khai hội dễ phải xếp hàng lâu ở quầy vé và bãi xe. Lịch Tam Chúc 2027 cần xem lại.",
+  "links": [
+   {
+    "title": "Lễ hội đầu năm 2026 ở Ninh Bình (Báo Văn Hóa)",
+    "url": "https://baovanhoa.vn/van-hoa/nhung-le-hoi-truyen-thong-dau-nam-2026-o-ninh-binh-205427.html"
+   },
+   {
+    "title": "Cẩm nang du lịch chùa Bái Đính (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-chua-bai-dinh-4833152.html"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "den-tran-nam-dinh",
+  "group": "dau-nam",
+  "name": "Khai ấn đền Trần Nam Định",
+  "dest": "Nam Định",
+  "slug": "ninh-binh",
+  "when": "Lễ khai ấn vào đêm 14 tháng Giêng (19/2/2027). Năm 2026 ấn được phát từ 5h sáng rằm, năm 2027 rằm là 20/2/2027.",
+  "nights": 1,
+  "why": "Nghi lễ của đất nhà Trần, ghép được với chùa Phổ Minh và một vòng ăn uống phố cũ Nam Định.",
+  "stops": [
+   "Đền Trần",
+   "Chùa Phổ Minh",
+   "Cột cờ Nam Định",
+   "Bảo tàng Dệt Nam Định",
+   "Hồ Vị Xuyên"
+  ],
+  "tip": "Đi sáng rằm sẽ dễ thở hơn đêm 14. Lễ gọn là đủ, rồi ghé ăn xôi xíu, bánh xíu páo.",
+  "caution": "Đêm khai ấn cực đông, có năm khách không vào nổi bên trong. Không nên đưa trẻ nhỏ đi đêm này, và tránh mua ấn của người bán ngoài đường.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch đền Trần (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-den-tran-5044242.html"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "hoi-lim-kinh-bac",
+  "group": "dau-nam",
+  "name": "Hội Lim và chùa cổ Kinh Bắc",
+  "dest": "Bắc Ninh",
+  "slug": "bac-ninh",
+  "when": "Hội Lim ngày 12 và 13 tháng Giêng (17/2/2027 và 18/2/2027).",
+  "nights": 1,
+  "why": "Nghe quan họ ngay ở đất quan họ, rồi thăm mấy ngôi chùa cổ và làng tranh gần đó.",
+  "stops": [
+   "Đền Bà Chúa Kho",
+   "Núi Lim",
+   "Chùa Phật Tích",
+   "Chùa Bút Tháp",
+   "Làng tranh Đông Hồ"
+  ],
+  "tip": "Lim cách Hà Nội khoảng 55 km, đi trong ngày cũng kịp. Muốn thong thả thì để chùa Bút Tháp và Đông Hồ sang ngày sau.",
+  "caution": "Chính hội rất đông, giữ kỹ điện thoại và ví. Ở đền Bà Chúa Kho nên tự sắp lễ gọn, từ chối người mời khấn thuê hay sắm lễ hộ.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch hội Lim (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-hoi-lim-5044737.html"
+   },
+   {
+    "title": "Khai mạc Lễ hội Đền Bà Chúa Kho năm 2026 (Nhân Dân)",
+    "url": "https://nhandan.vn/post-945491.html"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "con-son-kiep-bac",
+  "group": "dau-nam",
+  "name": "Côn Sơn, Kiếp Bạc mùa xuân",
+  "dest": "Hải Phòng",
+  "slug": "hai-phong",
+  "when": "Hội xuân năm 2026 từ mùng 10 đến 23 tháng Giêng. Nếu giữ lệ thì năm 2027 là 15/2/2027 đến 28/2/2027, chờ lịch chính thức.",
+  "nights": 1,
+  "why": "Có rừng thông, chùa cổ và đền thờ Nguyễn Trãi, hợp người thích lịch sử hơn là chen lễ.",
+  "stops": [
+   "Chùa Côn Sơn",
+   "Đền thờ Nguyễn Trãi",
+   "Núi Ngũ Nhạc",
+   "Đền Kiếp Bạc"
+  ],
+  "tip": "Côn Sơn cũ thuộc Hải Dương, nay thuộc Hải Phòng, tìm đường nhớ tra đúng tên. Muốn yên tĩnh thì tránh tối khai hội.",
+  "caution": "Tối khai hội có biểu diễn nên đông và khó gửi xe. Lên Ngũ Nhạc phải leo bậc, trời mưa phùn dễ trơn.",
+  "links": [
+   {
+    "title": "Khai hội mùa xuân Côn Sơn - Kiếp Bạc 2026 (Pháp luật Việt Nam)",
+    "url": "https://baophapluat.vn/toi-6-3-chinh-thuc-khai-hoi-mua-xuan-con-son-kiep-bac-2026.html"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "tay-thien-tam-dao",
+  "group": "dau-nam",
+  "name": "Tây Thiên và Tam Đảo",
+  "dest": "Tam Đảo",
+  "slug": "tam-dao",
+  "when": "Lễ hội Tây Thiên vào rằm tháng Hai âm (22/3/2027). Đi trước hoặc sau ngày này sẽ thưa hơn.",
+  "nights": 1,
+  "why": "Nơi thờ Quốc Mẫu Tây Thiên nằm trong rừng, đi lễ xong lên Tam Đảo ngủ một đêm cho mát.",
+  "stops": [
+   "Thiền viện Trúc Lâm Tây Thiên",
+   "Đền Thượng Tây Thiên",
+   "Thị trấn Tam Đảo",
+   "Nhà thờ đá Tam Đảo"
+  ],
+  "tip": "Có xe điện và cáp treo, giá dán ở điểm bán vé. Mang áo khoác mỏng vì trên núi lạnh hơn dưới chân.",
+  "caution": "Ngày rước kiệu Quốc Mẫu đông. Đường lên Tam Đảo nhiều cua, hay có sương mù, lái xe chậm.",
+  "links": [
+   {
+    "title": "Cổng trời Tây Thiên mở hội (VTC News)",
+    "url": "https://vtcnews.vn/cong-troi-tay-thien-mo-hoi-ar931800.html"
+   },
+   {
+    "title": "Thiền viện Trúc Lâm Tây Thiên (MIA.vn)",
+    "url": "https://mia.vn/cam-nang-du-lich/thien-vien-truc-lam-tay-thien-12221"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "ngu-hanh-son",
+  "group": "dau-nam",
+  "name": "Hội Quán Thế Âm Ngũ Hành Sơn",
+  "dest": "Đà Nẵng",
+  "slug": "da-nang",
+  "when": "Năm 2026 hội từ 17 đến 20 tháng Hai âm, lễ chính ngày 19. Tính theo lệ đó, năm 2027 là 24/3/2027 đến 27/3/2027, lễ chính 26/3/2027.",
+  "nights": 2,
+  "why": "Lễ hội Phật giáo ngay dưới chân núi đá, đi xong vẫn kịp ra biển hoặc vào Hội An.",
+  "stops": [
+   "Chùa Quán Thế Âm",
+   "Ngũ Hành Sơn",
+   "Làng đá Non Nước",
+   "Bãi biển Non Nước"
+  ],
+  "tip": "Lễ chính bắt đầu từ sáng sớm, năm 2026 là 7h. Tối có văn nghệ và gian hàng, hợp nhà có trẻ.",
+  "caution": "Các đường quanh chùa đông và có thể bị phân luồng. Bậc đá, hang động ở Ngũ Hành Sơn trơn khi mưa.",
+  "links": [
+   {
+    "title": "Lễ hội Quán Thế Âm - Ngũ Hành Sơn 2026 (Báo Văn Hóa)",
+    "url": "https://baovanhoa.vn/van-hoa/le-hoi-quan-the-am-ngu-hanh-son-2026-dien-ra-dau-thang-4-205187.html"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "nui-ba-den",
+  "group": "dau-nam",
+  "name": "Núi Bà Đen và Tòa Thánh",
+  "dest": "Tây Ninh",
+  "slug": "tay-ninh",
+  "when": "Hội xuân thường mở từ tối mùng 4 Tết (9/2/2027) đến rằm tháng Giêng (20/2/2027). Từ mùng 6 thường thong thả hơn.",
+  "nights": 1,
+  "why": "Có cáp treo nên đi cùng ông bà được, hôm sau thăm thêm Tòa Thánh Tây Ninh.",
+  "stops": [
+   "Chùa Bà",
+   "Đỉnh núi Bà Đen",
+   "Tượng Phật Bà Tây Bổ Đà Sơn",
+   "Tòa Thánh Tây Ninh",
+   "Hồ Dầu Tiếng"
+  ],
+  "tip": "Đi sáng sớm, mua vé cáp treo trước. Vé cổng tham khảo 10.000đ người lớn, 5.000đ trẻ em, chưa gồm cáp treo.",
+  "caution": "Mùng 1 đến mùng 3 và ngày rằm đông nhất, có thể phải chờ cáp lâu. Mua vé ở kênh chính thức.",
+  "links": [
+   {
+    "title": "Tết 2027 và kinh nghiệm đi lễ núi Bà Đen (Sun Paradise Land)",
+    "url": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/tet-nguyen-dan-2027-lich-nghi-tet-va-kinh-nghiem-di-le-nui-ba-den-41013"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "ba-chua-xu",
+  "group": "dau-nam",
+  "name": "Miếu Bà Chúa Xứ, núi Sam",
+  "dest": "Châu Đốc",
+  "slug": "chau-doc",
+  "when": "Khách đông từ tháng Giêng đến tháng Tư âm. Lễ vía từ 23 đến 27 tháng Tư âm (28/5/2027 đến 1/6/2027), đông nhất ngày 25 (30/5/2027).",
+  "nights": 2,
+  "why": "Đi lễ rồi xem luôn rừng tràm và vùng Bảy Núi, đủ cho một chuyến miền Tây khác với miệt vườn.",
+  "stops": [
+   "Miếu Bà Chúa Xứ",
+   "Lăng Thoại Ngọc Hầu",
+   "Núi Sam",
+   "Rừng tràm Trà Sư",
+   "Hồ Tà Pạ"
+  ],
+  "tip": "Lễ gọn là được. Tết 2026 đường vào kẹt nhất khoảng 9h đến 10h và 15h đến 17h, nên tránh hai khung này.",
+  "caution": "Tết 2026 có người mất khoảng 40 phút cho 500 m đường vào. Coi chừng móc túi và cò mời dịch vụ.",
+  "links": [
+   {
+    "title": "Gần 40 phút viếng miếu Bà Chúa Xứ dịp Tết (Znews)",
+    "url": "https://znews.vn/doi-nang-40-phut-vieng-mieu-ba-chua-xu-dip-tet-post1629322.html"
+   },
+   {
+    "title": "Lễ hội miếu Bà Chúa Xứ (Vietnam Discovery)",
+    "url": "https://vietnamdiscovery.com/vi/activities/ba-chua-xu-temple-festival/"
+   },
+   {
+    "title": "Lịch âm 2027 Đinh Mùi (FPT Shop)",
+    "url": "https://fptshop.com.vn/tin-tuc/for-gamers/lich-am-2027-dinh-mui-lich-am-duong-12-thang-ngay-le-va-lich-nghi-218617"
+   }
+  ]
+ },
+ {
+  "id": "co-to",
+  "group": "dao",
+  "name": "Cô Tô, đảo xa Quảng Ninh",
+  "dest": "Cô Tô",
+  "slug": "co-to",
+  "when": "Hợp nhất đầu hè để tắm biển. Tháng 5 đến tháng 8 nhiều chuyến tàu và cũng đông khách.",
+  "nights": 2,
+  "why": "Biển trong mà vẫn gần Hà Nội, vừa một kỳ nghỉ cuối tuần dài.",
+  "stops": [
+   "Cảng Ao Tiên",
+   "Thị trấn Cô Tô",
+   "Bãi đá Cầu Mỵ",
+   "Bãi Hồng Vàn",
+   "Cô Tô Con"
+  ],
+  "tip": "Tàu cao tốc từ Ao Tiên khoảng 60 phút, vé tham khảo 250.000đ đến 330.000đ một lượt, phí qua cảng thường tính riêng.",
+  "caution": "Đầu năm trời lạnh, có gió mùa là tàu có thể nghỉ. Gọi hãng tàu trước ngày đi và ngày về, chừa thêm một ngày.",
+  "links": [
+   {
+    "title": "Cảng Ao Tiên, lịch tàu và giá vé (Sun Paradise Land)",
+    "url": "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/cang-ao-tien-van-don-quang-ninh-cap-nhat-lich-tau-va-gia-ve-30301"
+   }
+  ]
+ },
+ {
+  "id": "quan-lan-minh-chau",
+  "group": "dao",
+  "name": "Quan Lạn, Minh Châu yên tĩnh",
+  "dest": "Quan Lạn",
+  "slug": "co-to",
+  "when": "Hợp từ cuối xuân sang hè. Mùa cao điểm tháng 5 đến tháng 8 có thêm chuyến tàu.",
+  "nights": 2,
+  "why": "Bãi cát dài và ít ồn hơn Cô Tô, hợp nhà muốn nghỉ thật sự.",
+  "stops": [
+   "Cảng Ao Tiên",
+   "Bãi Minh Châu",
+   "Rừng trâm Minh Châu",
+   "Bãi Quan Lạn",
+   "Đình Quan Lạn"
+  ],
+  "tip": "Tàu chạy khoảng 40 đến 60 phút. Vé tham khảo Quan Lạn 160.000đ đến 180.000đ, Minh Châu khoảng 200.000đ một lượt. Xem kỹ vé cập bến nào.",
+  "caution": "Mùa lạnh ít dịch vụ mở cửa. Biển động thì tàu nghỉ, đừng xếp lịch về sát giờ làm.",
+  "links": [
+   {
+    "title": "Cảng Ao Tiên, lịch tàu và giá vé (Sun Paradise Land)",
+    "url": "https://sunparadiseland.com/SunParadiseLandQuangNinh/tin-tuc/cang-ao-tien-van-don-quang-ninh-cap-nhat-lich-tau-va-gia-ve-30301"
+   },
+   {
+    "title": "Khám phá đảo Quan Lạn (Vietnam Discovery)",
+    "url": "https://vietnamdiscovery.com/vi/ha-long-bay/attractions/quan-lan-island/"
+   }
+  ]
+ },
+ {
+  "id": "con-co",
+  "group": "dao",
+  "name": "Cồn Cỏ, đảo tiền tiêu nhỏ",
+  "dest": "Cồn Cỏ",
+  "slug": "quang-tri",
+  "when": "Tháng 3 đến tháng 6, biển êm. Tháng 7 đến tháng 11 dễ gặp mưa bão.",
+  "nights": 2,
+  "why": "Đảo nhỏ, ít khách, đi bộ là hết các điểm và còn san hô để lặn ngắm.",
+  "stops": [
+   "Cảng Cửa Việt",
+   "Bến Nghè",
+   "Cột cờ Cồn Cỏ",
+   "Hải đăng Cồn Cỏ",
+   "Bãi Tranh"
+  ],
+  "tip": "Tàu cao tốc đi 8h thứ Hai, Ba, Năm, Bảy, khoảng 1,5 giờ, vé 270.000đ. Chuyến về thường 8h hôm sau. Mang giấy tờ tùy thân và tiền mặt.",
+  "caution": "Biển xấu là tàu hoãn, nên chừa ngày dự phòng. Đảo ít phòng, phải đặt trước. Không mua hay ăn loài đang được bảo vệ.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch Cồn Cỏ (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-con-co-5074347.html"
+   }
+  ]
+ },
+ {
+  "id": "ly-son",
+  "group": "dao",
+  "name": "Lý Sơn và đảo Bé",
+  "dest": "Lý Sơn",
+  "slug": "ly-son",
+  "when": "Tháng 4 đến tháng 8 hợp tắm biển. Cuối tháng 12 đến tháng 4 có rêu xanh trên bãi đá.",
+  "nights": 2,
+  "why": "Có miệng núi lửa cũ, ruộng tỏi và vách đá, mỗi mùa một cảnh khác nhau.",
+  "stops": [
+   "Cảng Sa Kỳ",
+   "Cổng Tò Vò",
+   "Chùa Hang",
+   "Hang Câu",
+   "Đỉnh Thới Lới",
+   "Đảo Bé"
+  ],
+  "tip": "Tàu từ Sa Kỳ khoảng 35 phút, mua vé cần giấy tờ tùy thân. Sang đảo Bé nên đi chuyến sáng, chiều ít chuyến về.",
+  "caution": "Gặp gió mùa có khi kẹt lại đảo vài ngày. Tháng 9 đến tháng 12 hay mưa bão. Đá có rêu rất trơn.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch Lý Sơn (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-ly-son-4114764.html"
+   }
+  ]
+ },
+ {
+  "id": "phu-quy",
+  "group": "dao",
+  "name": "Phú Quý chạy xe quanh đảo",
+  "dest": "Phú Quý",
+  "slug": "phu-quy",
+  "when": "Tháng 12 đến tháng 6. Tháng 9 đến tháng 11 hay có bão.",
+  "nights": 2,
+  "why": "Chạy xe máy một vòng là gặp vịnh tắm, ghềnh đá và chợ cá, hợp người thích tự đi.",
+  "stops": [
+   "Cảng Phan Thiết",
+   "Vịnh Triều Dương",
+   "Bãi Nhỏ",
+   "Gành Hang",
+   "Đỉnh Cao Cát",
+   "Hòn Tranh"
+  ],
+  "tip": "Tàu từ Phan Thiết mất khoảng 2,5 đến 3,5 giờ, nhiều ngày chỉ một hai chuyến. Mua vé tàu trước rồi hãy đặt phòng.",
+  "caution": "Tuyến này sóng mạnh, dễ say, nhớ uống thuốc trước. Sau Tết vẫn có đợt gió lớn làm tàu nghỉ.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch đảo Phú Quý (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html"
+   },
+   {
+    "title": "Tàu đi Phú Quý kín khách đến hết tháng 2 (Znews)",
+    "url": "https://znews.vn/tau-di-phu-quy-kin-khach-den-het-thang-2-post1628763.html"
+   }
+  ]
+ },
+ {
+  "id": "nam-du",
+  "group": "dao",
+  "name": "Nam Du, chùm đảo Tây Nam",
+  "dest": "Nam Du",
+  "slug": "ha-tien",
+  "when": "Tháng 10 đến tháng 4, mùa khô và biển lặng, hợp đi ngay sau Tết.",
+  "nights": 2,
+  "why": "Đầu năm miền Bắc còn rét thì ở đây tắm biển được, một ngày ghé được vài đảo.",
+  "stops": [
+   "Cảng Rạch Giá",
+   "Hòn Lớn",
+   "Bãi Chệt",
+   "Hòn Mấu",
+   "Hòn Dầu"
+  ],
+  "tip": "Đi từ Rạch Giá là tiện nhất, tàu nhanh khoảng 2 giờ, vé tham khảo 170.000đ đến 350.000đ. Tuyến từ Hà Tiên không chạy quanh năm.",
+  "caution": "Điện và mạng hay chập chờn, mang sạc dự phòng. Từ khoảng tháng 5 mưa nhiều, tàu có thể giảm chuyến.",
+  "links": [
+   {
+    "title": "Cẩm nang du lịch Nam Du (VnExpress)",
+    "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html"
+   }
+  ]
+ },
+ {
+  "id": "con-dao",
+  "group": "dao",
+  "name": "Côn Đảo, viếng mộ và tắm biển",
+  "dest": "Côn Đảo",
+  "slug": "con-dao",
+  "when": "Sau Tết đến khoảng tháng 9, biển êm hơn. Rùa đẻ trứng khoảng tháng 4 đến tháng 9.",
+  "nights": 3,
+  "why": "Vừa có nơi tưởng niệm lịch sử, vừa có rừng và bãi tắm vắng trên cùng một đảo.",
+  "stops": [
+   "Nghĩa trang Hàng Dương",
+   "Nhà tù Côn Đảo",
+   "Miếu Bà Phi Yến",
+   "Chùa Núi Một",
+   "Bãi Đầm Trầu",
+   "Hòn Bảy Cạnh"
+  ],
+  "tip": "Bay từ TP.HCM hoặc Cần Thơ chưa tới một giờ. Đi viếng nên ăn mặc kín, lễ gọn. Xem rùa phải đăng ký với vườn quốc gia.",
+  "caution": "Tháng 10 đến tháng 2 sóng lớn, tàu dễ hoãn. Ngay sau Tết vẫn cần xem dự báo. Kiểm lại lịch tàu, chuyến bay vì nguồn đã cũ.",
+  "links": [
+   {
+    "title": "Kinh nghiệm du lịch Côn Đảo (VnExpress)",
+    "url": "https://vnexpress.net/kinh-nghiem-du-lich-con-dao-4019147.html"
+   }
+  ]
+ },
+ {
+  "id": "huu-lien",
+  "group": "hiem",
+  "name": "Hữu Liên, thảo nguyên Đồng Lâm",
+  "dest": "Hữu Liên",
+  "slug": "lang-son",
+  "when": "Mùa khô, khi Đồng Lâm thành đồng cỏ. Mùa mưa có phần ngập nước.",
+  "nights": 1,
+  "why": "Ngủ nhà sàn giữa thung lũng đá vôi, làng dự tuyển danh hiệu làng du lịch của UN Tourism năm 2026.",
+  "stops": [
+   "Bản du lịch Hữu Liên",
+   "Thảo nguyên Đồng Lâm",
+   "Hồ Nong Dùng",
+   "Thác Khe Dầu"
+  ],
+  "tip": "Gọi homestay trước để hỏi mực nước và đặt cơm. Đi hai ngày một đêm từ Hà Nội là vừa.",
+  "caution": "Rừng đặc dụng, không đốt lửa bừa bãi hay xả rác. Sau mưa đường và bờ thác trơn.",
+  "links": [
+   {
+    "title": "Năm làng quê trên đường tới “Làng du lịch tốt nhất thế giới” 2026 (VietnamPlus)",
+    "url": "https://www.vietnamplus.vn/nam-lang-que-tren-duong-toi-lang-du-lich-tot-nhat-the-gioi-2026-co-gi-dac-biet-post1129931.vnp"
+   }
+  ]
+ },
+ {
+  "id": "lang-lo-phu-yen",
+  "group": "hiem",
+  "name": "Làng Lò, làng chài mái ngói",
+  "dest": "Làng Lò",
+  "slug": "tuy-hoa",
+  "when": "Nên chọn những tháng ít mưa, đầu năm đến hè. Nguồn chưa nêu mùa đẹp riêng của làng.",
+  "nights": 2,
+  "why": "Ngõ nhỏ, nhà ngói và hàng dừa ra tận biển, còn giữ nếp làng chài hơn là khu nghỉ dưỡng.",
+  "stops": [
+   "Làng Lò",
+   "Vịnh Vũng Rô",
+   "Bãi Môn",
+   "Mũi Điện",
+   "Tháp Nhạn"
+  ],
+  "tip": "Làng ở Hòa Hiệp, Đắk Lắk, trước là Phú Yên. Hỏi homestay về món biển trong ngày và lịch lễ hội của làng.",
+  "caution": "Đây là làng đang sống, xin phép trước khi chụp người hay vào sân nhà. Bãi biển vắng, không có cứu hộ thì đừng bơi xa.",
+  "links": [
+   {
+    "title": "Năm làng quê trên đường tới “Làng du lịch tốt nhất thế giới” 2026 (VietnamPlus)",
+    "url": "https://www.vietnamplus.vn/nam-lang-que-tren-duong-toi-lang-du-lich-tot-nhat-the-gioi-2026-co-gi-dac-biet-post1129931.vnp"
+   }
+  ]
+ },
+ {
+  "id": "mang-den",
+  "group": "hiem",
+  "name": "Măng Đen, nhà trên cây",
+  "dest": "Măng Đen",
+  "slug": "mang-den",
+  "when": "Đi quanh năm được, đầu năm trời lạnh khô. Nguồn chưa nêu mùa đẹp riêng của khu nhà cây.",
+  "nights": 2,
+  "why": "Ngủ nhà gỗ giữa rừng, ngày chỉ đi bộ, đạp xe và đọc sách, hợp người cần yên.",
+  "stops": [
+   "Măng Đen Treehouse",
+   "Thác Pa Sỹ",
+   "Hồ Đăk Ke",
+   "Tượng Đức Mẹ Măng Đen"
+  ],
+  "tip": "Phòng trên cây ít, đặt sớm. Măng Đen nay thuộc Quảng Ngãi, trước là Kon Tum. Mang áo ấm.",
+  "caution": "Nhà trên cao không hợp người khó leo hoặc trẻ quá nhỏ. Đêm lạnh, đường đèo hay có sương.",
+  "links": [
+   {
+    "title": "Năm làng quê trên đường tới “Làng du lịch tốt nhất thế giới” 2026 (VietnamPlus)",
+    "url": "https://www.vietnamplus.vn/nam-lang-que-tren-duong-toi-lang-du-lich-tot-nhat-the-gioi-2026-co-gi-dac-biet-post1129931.vnp"
+   }
+  ]
+ },
+ {
+  "id": "lang-noi-tan-lap",
+  "group": "hiem",
+  "name": "Làng nổi Tân Lập, rừng tràm",
+  "dest": "Tân Lập",
+  "slug": "tay-ninh",
+  "when": "Mùa khô đầu năm dễ đi bộ. Mùa nước nổi cảnh khác hẳn, hỏi trước khi đi.",
+  "nights": 0,
+  "why": "Đường nhỏ xuyên rừng tràm và xuồng len kênh, chỉ cách TP.HCM khoảng 100 km.",
+  "stops": [
+   "Bến thuyền Tân Lập",
+   "Đường đi bộ xuyên rừng tràm",
+   "Tháp ngắm cảnh"
+  ],
+  "tip": "Đi sáng sớm cho mát, đường trong rừng dài chừng 5 km. Ăn trưa thử cá lóc nướng cuốn lá sen non.",
+  "caution": "Chỗ này trước thuộc Long An, nay là Tây Ninh, cách núi Bà Đen khá xa, đừng ghép vội. Mang thuốc chống muỗi.",
+  "links": [
+   {
+    "title": "4 địa điểm đi chơi Tết Dương lịch 2027 gần TP.HCM (VietNamNet)",
+    "url": "https://vietnamnet.vn/4-dia-diem-di-choi-tet-duong-lich-2027-gan-tphcm-dep-hap-dan-2587855.html"
+   }
+  ]
+ },
+ {
+  "id": "ban-xoi-ba-vi",
+  "group": "hiem",
+  "name": "Bản Xôi, Ba Vì, Đường Lâm",
+  "dest": "Ba Vì",
+  "slug": "ha-noi",
+  "when": "Cuối tuần quanh năm. Sáng sớm mùa lạnh mặt hồ hay có sương.",
+  "nights": 1,
+  "why": "Nhà sàn sát hồ cách trung tâm Hà Nội khoảng 50 km, đổi gió một đêm mà không đi xa.",
+  "stops": [
+   "Làng cổ Đường Lâm",
+   "Thung lũng Bản Xôi",
+   "Vườn quốc gia Ba Vì"
+  ],
+  "tip": "Đặt chỗ và đặt món trước, nhất là lợn mán, gà đồi, cơm lam. Ghé Đường Lâm lúc đi hoặc về đều tiện.",
+  "caution": "Cuối tuần, lễ Tết đông. Trẻ nhỏ chơi gần hồ cần có người lớn đi cùng. Đường lên Ba Vì dốc và nhiều cua.",
+  "links": [
+   {
+    "title": "Miền Bắc, đi chơi Tết Dương lịch 2027 ở đâu? (Báo Thế giới và Việt Nam)",
+    "url": "https://baoquocte.vn/mien-bac-di-choi-tet-duong-lich-2027-o-dau-485817.html"
+   }
+  ]
+ }
+]
