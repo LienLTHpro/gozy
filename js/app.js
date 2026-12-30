@@ -115,7 +115,10 @@ const heart = (p, dest, cls = '') => { const k = reg({ ...p, dest: dest || p.des
 const stars = p => p.rating ? `<span class="sm mute">${ic('star')}${String(p.rating.score).replace('.', ',')}${p.rating.score > 5 ? '/10' : ''} (${P.vnd(p.rating.count).replace('đ', '')} đánh giá, ${esc(p.rating.by)})</span>` : '';
 const card = (p, act, v, dest, sub) => `<div class="hot"><button data-a="${act}" data-v="${esc(v)}"><div class="pic">${picOf(p)}${!shot(p.id) && !(photoOf(p) || {}).own ? '<i class="ill">Ảnh minh họa</i>' : ''}</div><h3>${esc(p.name)}</h3><span class="sm mute">${esc(sub != null ? sub : p.area || p.place || '')}</span>${stars(p)}</button>${heart(p, dest, 'on')}</div>`;
 const when = d => { const m = /^(\d{4})-(\d{2})/.exec(d || ''); return m ? `giá ghi nhận tháng ${+m[2]}/${m[1]}` : esc(d); };
-const demoOn = () => AI.local ? S.set.demo === true : S.set.demo !== false;
+// iPhone bỏ qua thẻ chặn phóng to trong một số trường hợp, nên chặn thêm thao tác chụm tay
+['gesturestart', 'gesturechange'].forEach(n => document.addEventListener(n, e => e.preventDefault(), { passive: false }));
+document.addEventListener('touchmove', e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+const demoOn = () => AI.local ? S.set.demoL === true : S.set.demo !== false;
 const DEMO = '<span class="tag">Ví dụ</span>';
 const hotCard = h => card(h, 'hot', h.id, h.dest, h.place);
 // Chuyến đã về hiện như một tấm ảnh kỷ niệm, mọi con số lấy từ lịch trình và đánh giá thật của chuyến đó
@@ -396,7 +399,7 @@ const line = (t, rows, ro, wet) => rows.map((o, k) => {
   if (p.cat === 'see') return `${pre}<li class="dy-see ${s.st}">${picOf(p)}${illTag(p)}<${tag} class="dy-open"${hit}><b>${esc(p.name)}</b><span>${off ? 'Bỏ qua' : done ? 'Đã đến' : `${hrs(s.dur)}${price ? ', ' + price : ''}`}</span></${tag}><span class="dy-at">${off ? 'Bỏ qua' : P.hm(o.start)}${done ? `<i>${ic('check')}Đã đến</i>` : wet && OUT.includes(p.kind) && !off ? `<i>${ic('rain')}Có thể mưa</i>` : ''}</span>${swap}</li>${w}${rest}`;
   const st = p.cat === 'stay', sub = st ? p.area : done ? 'Đã đến' : off ? 'Bỏ qua' : (P.range(p) || p.dish || p.area || ''); return `${pre}<li class="dy-eat ${s.st}">${picOf(p)}<div class="dy-tx"><span><strong>${off ? '' : P.hm(o.start)}</strong> ${st ? 'Nhận phòng' : MEALS[s.slot] || (p.kind === 'cafe' ? 'Cà phê' : 'Ăn nhẹ')}</span><${tag}${hit}${ro ? ' class="nm"' : ''}>${esc(p.name)}</${tag}><span>${esc(sub)}</span></div>${swap}</li>${w}${rest}`;
 }).join('');
-const dayTitle = (t, d) => { const l = seesOf(t, d).map(p => tidy(p.name)); return l.length ? l.slice(0, 2).join(' và ') : d.title || P.dayName(d.date); };
+const dayTitle = (t, d) => { const l = seesOf(t, d).map(p => tidy(p.name)); return l.length ? (n => n.join(n.some(x => / và /.test(x)) ? ', ' : ' và '))(l.slice(0, 2)) : d.title || P.dayName(d.date); };
 const dayCover = (t, d, i, rows, cls = '') => { const l = seesOf(t, d), last = rows[rows.length - 1], per = d.stops.reduce((a, s) => { const p = t.places[s.p]; return a + (p && p.cat !== 'stay' ? (P.placeCost(p, t) ?? (p.cat === 'eat' ? ({ sang: 5e4, trua: 9e4, toi: 14e4 }[s.slot] || 5e4) * P.people(t) : 0)) : 0); }, 0) / Math.max(1, P.people(t)); return `<div class="dy-cover ${cls}">${pickPic(l, new Set(), 1) || cityPic(P.dayDest(t, { days: [d], stays: [] }, 0), new Set()) || cover(t, d.date)}<div class="dy-cap"><h1>${esc(dayTitle(t, d))}</h1><p class="dy-sum">${rows.length ? `<span>${ic('clock')}${P.hm(rows[0].start)} đến ${P.hm(last.end)}</span>` : ''}${P.legs(t).length > 1 ? `<span>${ic('pin')}${esc(P.dayDest(t, { days: [d], stays: [] }, 0))}</span>` : ''}${per >= 1e4 ? `<span>${ic('money')}Khoảng ${P.short(per)}/người</span>` : ''}</p></div></div>`; };
 const wetDay = (t, i) => { const w = wxOf(t, i); return w ? w.rain >= 50 || w.sky === 'dong' || w.sky === 'mua' && w.rain == null : false; };
 const wxBar = (t, i, live) => {
@@ -646,7 +649,7 @@ const makeDemo = () => {
   pickPlan(c, 0); c.plan.days.forEach((d, i) => rowsOf(c, i).forEach(o => { o.s.st = 'done'; o.s.at = o.start; })); Object.values(c.places).filter(p => p.cat !== 'stay').forEach((p, i) => { p.rate = i % 6 === 5 ? -1 : 1; p.tags = [R.reasons[p.rate > 0 ? 'good' : 'bad'][i % 6]]; }); c.rated = true; c.fit = 'tot'; c.memory = 'Sáng dậy sớm đi dạo quanh hồ, cả nhà chia nhau ly sữa đậu nành nóng.'; bill(c, 0, 'Ăn tối', 650000, 'eat'); bill(c, 0, 'Khách sạn', 2400000, 'stay'); bill(c, 1, 'Vé tham quan', 780000, 'see'); bill(c, 1, 'Đặc sản làm quà', 900000, 'shop'); bill(c, 2, 'Taxi', 520000, 'move');
   S.trips = S.trips.filter(t => !t.demo || ![a, b, c].some(x => x.dest === t.dest)); S.trips.push(a, b, c); if (U.trip && !T()) { U.trip = null; U.view = 'home'; } S.demoMade = day0 + 'b'; save();
 };
-const setDemo = on => { S.set.demo = on; if (!on) { S.trips = S.trips.filter(t => !t.demo); S.demoMade = false; if (U.trip && !S.trips.some(t => t.id === U.trip)) U.trip = null; } else makeDemo(); save(); render(true); };
+const setDemo = on => { S.set.demo = S.set.demoL = on; if (!on) { S.trips = S.trips.filter(t => !t.demo); S.demoMade = false; if (U.trip && !S.trips.some(t => t.id === U.trip)) U.trip = null; } else makeDemo(); save(); render(true); };
 
 // ---------- định vị: chỉ hiện ở nơi trình duyệt cho phép ----------
 let geoOK = false, geoOn = null; try { const pp = document.permissionsPolicy || document.featurePolicy; geoOK = !!navigator.geolocation && (pp ? pp.allowsFeature('geolocation') : !window.claude); } catch (e) { }
@@ -774,7 +777,7 @@ document.addEventListener('change', async e => { const x = e.target;
   else if (x.id === 'restore') { const f = x.files[0]; x.value = ''; if (!f) return; try { const j = JSON.parse(await f.text()); if (j.v !== 1 || !Array.isArray(j.trips)) throw 0; pending = j; ask2('Thay dữ liệu trên máy này?', `File có ${j.trips.length} chuyến. Dữ liệu hiện có (${S.trips.length} chuyến, chi phí, sổ tay) sẽ bị thay bằng dữ liệu trong file.`, 'import2', '', 'Thay'); } catch (_) { toast('File này không phải bản sao lưu của app. Bạn chọn file có tên bắt đầu bằng "gozy".'); } } });
 
 // ---------- khởi động ----------
-S.trips = S.trips.filter((t, i, l) => !t.demo || !l.slice(i + 1).some(x => x.demo && x.dest === t.dest)); dress(); { const t = S.trips.find(t => t.plan && !t.sample && today(t) >= 0); if (t) openTrip(t); else render(); }
+if (!demoOn()) S.trips = S.trips.filter(t => !t.demo); S.trips = S.trips.filter((t, i, l) => !t.demo || !l.slice(i + 1).some(x => x.demo && x.dest === t.dest)); dress(); { const t = S.trips.find(t => t.plan && !t.sample && today(t) >= 0); if (t) openTrip(t); else render(); }
 const get = u => fetch(u).then(r => r.json()).catch(() => null);
 Promise.all([get('data/hot.json'), get('data/photos.json'), get('data/places.json'), get('data/themes.json')]).then(([h, ph, lib, th]) => {
   if (h) HOT = { updated: h.updated, items: (h.items || []).filter(x => x.name && (x.sources || []).length && (!x.until || x.until >= P.iso(now()))) };
