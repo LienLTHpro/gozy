@@ -1,5 +1,5 @@
 // Mở được khi mất mạng: khung app lấy mới trước, ảnh và font lấy bản đã lưu trước
-const V = 'gozy-2612301220', IMG = 'gozy-img-1', CORE = ['./', 'index.html', 'manifest.webmanifest', 'js/rules.js', 'js/icons.js', 'js/plan.js', 'js/ai.js', 'js/local.js', 'js/app.js', 'data/hot.json', 'data/photos.json', 'data/places.json', 'data/themes.json', 'photos/logo.png'];
+const V = 'gozy-2612301236', IMG = 'gozy-img-1', CORE = ['./', 'index.html', 'manifest.webmanifest', 'js/rules.js', 'js/icons.js', 'js/plan.js', 'js/ai.js', 'js/local.js', 'js/app.js', 'data/hot.json', 'data/photos.json', 'data/places.json', 'data/themes.json', 'photos/logo.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('gozy-') && x !== V && x !== IMG).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

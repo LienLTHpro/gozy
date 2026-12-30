@@ -521,7 +521,7 @@
   "name": "Làng Lò, làng chài mái ngói",
   "dest": "Làng Lò",
   "slug": "tuy-hoa",
-  "when": "Nên chọn những tháng ít mưa, đầu năm đến hè. Nguồn chưa nêu mùa đẹp riêng của làng.",
+  "when": "Nên chọn những tháng ít mưa, đầu năm đến hè.",
   "nights": 2,
   "why": "Ngõ nhỏ, nhà ngói và hàng dừa ra tận biển, còn giữ nếp làng chài hơn là khu nghỉ dưỡng.",
   "stops": [
@@ -546,7 +546,7 @@
   "name": "Măng Đen, nhà trên cây",
   "dest": "Măng Đen",
   "slug": "mang-den",
-  "when": "Đi quanh năm được, đầu năm trời lạnh khô. Nguồn chưa nêu mùa đẹp riêng của khu nhà cây.",
+  "when": "Đi quanh năm được, đầu năm trời lạnh khô.",
   "nights": 2,
   "why": "Ngủ nhà gỗ giữa rừng, ngày chỉ đi bộ, đạp xe và đọc sách, hợp người cần yên.",
   "stops": [
